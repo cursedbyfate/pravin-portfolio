@@ -11,8 +11,8 @@
   <meta name="theme-color" content="#F6F4EE" />
 
   <!-- Anime Face Website Logo / Favicon -->
-  <link rel="icon" type="image/png" href="./logo-anime.png" />
-  <link rel="apple-touch-icon" href="./logo-anime.png" />
+  <link rel="icon" type="image/jpeg" href="./anime.jpg" />
+  <link rel="apple-touch-icon" href="./anime.jpg" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -525,23 +525,6 @@
       gap: 16px;
       margin-bottom: 18px;
       flex-wrap: wrap;
-    }
-
-    .profile-avatar {
-      width: 78px;
-      height: 78px;
-      border-radius: 50%;
-      border: 2.5px solid var(--gold);
-      padding: 3px;
-      background: #fff;
-      box-shadow: 0 10px 24px -10px rgba(125, 94, 29, 0.4);
-      flex-shrink: 0;
-    }
-
-    .profile-inner {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
     }
 
     .identity-meta {
@@ -1571,7 +1554,7 @@
       <a class="brand" href="#top" aria-label="Pravin Vellasamy Home">
         <span class="brand-logo-wrap protected-media" oncontextmenu="return false;">
           <img
-            src="./logo-anime.png"
+            src="./anime.jpg"
             alt="Pravin Vellasamy anime logo"
             draggable="false"
             onerror="this.style.display='none';this.parentElement.classList.add('img-missing');"
@@ -1634,19 +1617,6 @@
         <div class="hero-grid">
           <div class="reveal">
             <div class="identity-row">
-              <div class="profile-avatar" oncontextmenu="return false;" aria-label="Portrait of Pravin Vellasamy">
-                <div class="profile-inner protected-media">
-                  <img
-                    src="./profile.jpg"
-                    alt="Pravin Vellasamy"
-                    draggable="false"
-                    onerror="this.style.display='none';this.parentElement.classList.add('img-missing');"
-                  />
-                  <span class="img-fallback" aria-hidden="true">PV</span>
-                  <span class="protected-shield" aria-hidden="true"></span>
-                </div>
-              </div>
-
               <div class="identity-meta">
                 <div class="status-pill">
                   <span class="status-dot" aria-hidden="true"></span>
@@ -1680,9 +1650,9 @@
             </blockquote>
           </div>
 
-          <!-- Orbiting Tech Stack Crest with Anime Face Center -->
+          <!-- Orbiting Tech Stack Crest with Real Profile Photo Center -->
           <div class="card orbit-panel reveal">
-            <div class="orbit-stage" aria-label="Rotating tech stack logos around Pravin Vellasamy anime avatar">
+            <div class="orbit-stage" aria-label="Rotating tech stack logos around Pravin Vellasamy">
               <div class="orbit-track" aria-hidden="true"></div>
               <div class="orbit-track-inner" aria-hidden="true"></div>
               <div class="orbit-ring" id="orbitRing"></div>
@@ -1690,9 +1660,10 @@
               <div class="orbit-center" oncontextmenu="return false;">
                 <div class="orbit-center-inner protected-media">
                   <img
-                    src="./logo-anime.png"
-                    alt="Pravin Vellasamy anime avatar"
+                    src="./profile.jpg"
+                    alt="Pravin Vellasamy"
                     draggable="false"
+                    style="object-position: center 20%;"
                     onerror="this.style.display='none';this.parentElement.classList.add('img-missing');"
                   />
                   <span class="img-fallback" style="font-size: 2.2rem;" aria-hidden="true">PV</span>
@@ -1844,7 +1815,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>&copy; <span id="yearSpan">2026</span> Pravin Vellasamy · Junior Full-Stack Python Developer · Rawang</span>
+      <span>© <span id="yearSpan">2026</span> Pravin Vellasamy · Junior Full-Stack Python Developer · Rawang</span>
       <div class="footer-socials" id="footerSocials"></div>
       <a class="footer-top" href="#top">Back to Top</a>
     </div>
@@ -1853,7 +1824,7 @@
   <!-- Project Details Modal -->
   <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-box">
-      <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
       <span class="eyebrow" id="modalIndex" style="margin-bottom: 4px;">PROJECT 01</span>
       <h3 id="modalTitle">Project Title</h3>
       <p class="project-desc" id="modalSummary"></p>
@@ -1880,7 +1851,7 @@
   <!-- Resume Preview Modal -->
   <div class="modal-backdrop" id="resumeModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
     <div class="modal-box resume-modal-box">
-      <button class="modal-close" id="resumeModalClose" aria-label="Close resume preview">&times;</button>
+      <button class="modal-close" id="resumeModalClose" aria-label="Close resume preview">×</button>
       <span class="eyebrow" style="margin-bottom: 4px;">Curriculum Vitae</span>
       <h3 id="resumeModalTitle">Pravin Vellasamy Resume</h3>
       <div class="project-actions" style="border-top: none; padding-top: 6px; margin-top: 0;">
@@ -2102,7 +2073,7 @@
             { layer: "Local Environment", detail: "VS Code with Live Server preview" },
             { layer: "Cloud Hosting", detail: "Cloudflare Pages automated Git deployment over HTTPS" }
           ],
-          note: "Commit profile.jpg, logo-anime.png, and resume.pdf inside the repository root to display custom media and the embedded PDF resume."
+          note: "Commit profile.jpg, anime.jpg, and resume.pdf inside the repository root to display custom media and the embedded PDF resume."
         }
       ],
 
