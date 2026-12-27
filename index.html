@@ -595,10 +595,11 @@
       margin-bottom: 20px;
     }
 
-    /* Compact Quote Block */
+   /* Compact Quote Block */
     .quote-card {
-      max-width: 440px;
-      padding: 13px 18px;
+      width: fit-content;
+      max-width: 100%;
+      padding: 14px 24px;
       border-left: 3px solid var(--gold);
       border-radius: 0 14px 14px 0;
       background: rgba(255, 255, 255, 0.78);
@@ -606,11 +607,13 @@
       border-right: 1px solid rgba(181, 142, 62, 0.22);
       border-bottom: 1px solid rgba(181, 142, 62, 0.22);
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px 14px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
       font-family: var(--font-mono);
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       font-weight: 600;
+      line-height: 1.5;
       color: var(--gold-deep);
     }
 
@@ -1642,11 +1645,11 @@
               <a href="#contact" class="btn btn-ghost">Contact Links</a>
             </div>
 
-            <blockquote class="quote-card" aria-label="Personal motto">
-              <span>I'm the best</span>
-              <span>I can do anything</span>
-              <span>I'm a winner</span>
-              <span>Today is my day</span>
+           <blockquote class="quote-card" aria-label="Personal motto">
+              <span>I'm the best!</span>
+              <span>I can do anything!</span>
+              <span>I'm a winner!</span>
+              <span>Today is my day!</span>
             </blockquote>
           </div>
 
